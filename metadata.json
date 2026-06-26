@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Guest Manager",
+  "description": "A responsive single-page application for managing and registering wedding guests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
